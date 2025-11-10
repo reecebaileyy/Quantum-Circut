@@ -1,0 +1,86 @@
+# .gitignore for an IBM Quantum (Qiskit) circuit project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / packaging
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.nb.html
+
+# Qiskit / IBM Quantum local config, tokens, caches
+.qiskit/
+.qiskitrc
+qiskitrc
+qiskit_settings.py
+qiskit_config.yml
+ibmq_token
+ibm_token.json
+ibm_token
+ibmq_credentials.json
+credentials.json
+ibmq_provider_credentials.json
+
+# Secrets / env
+.env
+.env.*
+secrets.*
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+# Logs / runtime
+*.log
+*.pid
+*.seed
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+Dockerfile.dev
+
+# Node (if frontend present)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Data / artifacts that shouldn't be committed
+data/
+outputs/
+results/
+plots/
+*.h5
+*.ckpt
